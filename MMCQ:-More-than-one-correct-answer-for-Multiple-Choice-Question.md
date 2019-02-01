@@ -14,7 +14,7 @@ It allows the user to add multiple answers by enabling toggle button. If true/ON
 - Media types allowed for question (text, image, audio)
 - Media types allowed for options (text, image, audio)
 - Max allowed characters for text input.
-- Can make options multiple answers correct
+- Can make options multiple selectable
 
 ## Preview Section
 
