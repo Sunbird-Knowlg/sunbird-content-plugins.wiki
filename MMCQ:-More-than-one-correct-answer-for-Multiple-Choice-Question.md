@@ -21,10 +21,6 @@ It allows the user to add multiple answers by enabling toggle button. If true/ON
 The dynamic preview will be enabled for the user to visualize the question as it will be rendered by Genie.
 And now user can select more than one answers
 
-## Help Section
-
-The help section will enable contextual help about the current field that the user is editing.
-
 ## Question Model Data
 
 ````
