@@ -5,7 +5,7 @@ Introducing a MMCQ plugin to allow users more than one correct answers multi-cho
 # Editor
 
 The editor module will consist of a question editor form:
-It allows user to add multiple answers by enabling toggle button. If true/ON user can able to select 2 options as answers for creating question
+It allows the user to add multiple answers by enabling toggle button. If true/ON user can able to select 2 options as answers for creating a question.
 
 ![](https://res.cloudinary.com/dyv5xp0ff/image/upload/v1549012357/MMCQ.png)
 
@@ -18,8 +18,8 @@ It allows user to add multiple answers by enabling toggle button. If true/ON use
 
 ## Preview Section
 
-Dynamic preview will be enabled for user to visualize the question as it will be rendered by Genie.
-And now user can slect more than one answers
+The dynamic preview will be enabled for the user to visualize the question as it will be rendered by Genie.
+And now user can select more than one answers
 
 ## Help Section
 
@@ -66,5 +66,3 @@ We will use HTML to render the question and the options. The option fields will 
 
 
 ## Evaluation
-
-If partial score enabled: 
