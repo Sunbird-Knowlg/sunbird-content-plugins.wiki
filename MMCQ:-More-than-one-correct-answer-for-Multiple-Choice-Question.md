@@ -35,21 +35,18 @@ And now user can select more than one answers
       "text": "Option - 1",
       "image": null,
       "audio": null,
-      "score": 1,
       "answer": true
     },
     {
       "text": "Option - 2",
       "image": null,
       "audio": null,
-      "score": 1,
       "answer": true
     },
     {
       "text": "Option - 3",
       "image": null,
       "audio": null,
-      "score": 1,
       "answer": false
     }
   ]
